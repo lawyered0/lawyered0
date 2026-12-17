@@ -17,9 +17,4 @@ I build open-source tools for day-to-day legal work and contribute to legal soft
 - [AssemblyLine #1137](https://github.com/SuffolkLITLab/docassemble-AssemblyLine/pull/1137) — Added an option to reuse PDFs already generated in the background when assembling a document bundle.
 - [LQ.AI #816](https://github.com/LegalQuants/lq-ai/pull/816) — Made files attached to a matter available to chats in that matter, subject to the user’s access permissions.
 
-### Proposed fixes for Open Terms Archive
-
-- [#1308](https://github.com/OpenTermsArchive/engine/pull/1308) — Keep every revision when two versions of a policy share a timestamp and would otherwise overwrite each other during ZIP extraction.
-- [#1309](https://github.com/OpenTermsArchive/engine/pull/1309) — Separate policy changes recovered after an interrupted run from technical upgrades so readers who filter out upgrades still see what changed.
-
 [Browse my public pull requests](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Alawyered0+-user%3Alawyered0+sort%3Aupdated-desc)
